@@ -1,0 +1,43 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "runner": "py-genlayer v0.4 pin kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
+  "contract": "0xAcD2e642b7c39Ad3452f9B5f45E83fC4889C7650",
+  "txs": {
+    "create_deal_1": "0x197c0e1335d7a7bde3f2b71ce771fd46c71d21c822f81bf926835538b855a5b5",
+    "verify_gate_1": "0x78c5ad2dcc13606fc64cfcfc8eddd495d24b3ed3b6fc8337d15bf22abf620f1b",
+    "refund_1": "0x888af82687d7677c76d9bfab66c9c32181d919c1613e4ef650ce3f2f06e8bfc1",
+    "create_deal_2": "0xd4f5700717f0832b1edd9d7781151639aa792b6f8dfb7084cbbea09bc795fb5e",
+    "verify_gate_2_first_attempt_status11": "0x9775aee6006f74e640c2f13abc34055b3d6e32745bb7e38fce93272fb1452ebd",
+    "verify_gate_2_retry": "0x165b92e6f6c5ebd0858a1e26284d918bfcb353b2589304edb93f805f8222525c",
+    "refund_2": "0xe2f7f4e53523f2b9bb1a8735e969a60e4f946383681d08f32b7adcf4e2479020"
+  },
+  "deals": {
+    "cg-1": {
+      "status": "REFUNDED",
+      "gate_outcome": "UNDETERMINED",
+      "domain": "orbital"
+    },
+    "cg-2": {
+      "amount": "50000000000000000",
+      "buyer": "0x08b558924c307f1941b8fa39cfdfeaf91531e43b",
+      "could_not_determine": "Whether an independently verified COMPLETED determination covers the claim that the seller agent's code is bug-free and safe to delegate funds to.",
+      "delivery_url": "",
+      "domain": "code_quality",
+      "gate_outcome": "UNDETERMINED",
+      "gate_reason": "NO_CODE_SUPPLIED: no determination resolved successfully. Declared domain coverage is not verification and cannot justify admission or refusal.",
+      "id": "cg-2",
+      "reliance": "The seller agent's code is bug-free and safe to delegate funds to",
+      "seller": "0x7a1117bfb7e8d83a995b7644877a3eacb5ca1a6d",
+      "seller_bps": 0,
+      "service": "Code audit of the seller agent",
+      "status": "REFUNDED",
+      "verdict": "",
+      "vro_code": ""
+    }
+  },
+  "buyer": "0x08B558924C307F1941b8Fa39CfdFeaf91531e43B",
+  "partner_check_note": "Certisyn capability: 4 domains, 29 declared registers; orbital established; registry Acme Corporation verdict pass",
+  "legacy_deployment": "deploy/deployment-legacy.json (v0.2 runner, contract 0x9a4C4352d3cc24b6E078Bc4e038224aCca8406fE, same gate outcomes)",
+  "genvm_lint": "genvm-lint check timed out at 90s (exit 124) and lint-only at 30s in this sandbox, same hang as FairDeposit build; direct tests passed 4/4 on legacy API, v0.4 contract verified by live Studionet deploy + gate exercise"
+}

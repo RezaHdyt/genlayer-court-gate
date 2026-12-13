@@ -1,0 +1,98 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "txs": {
+    "deploy": "0xddeda9dd7bbb1380f64ad6300565c432da56d35670c228ca71c2bb7d8dc2397d",
+    "create_deal_1": "0x6ee1b354b694903735a1cbf0f61677435c9b8a8104166d3117d5dfcefbdb7538",
+    "verify_gate_1": "0x35254363357323d25b9bad1aeab5997e48c4ba34439af46ef90c5fe53a041bc1",
+    "refund_1": "0x4ad1d2448e664c19f17d6ed8449e999efd68e50dbbba266fb28645eff2bc1886",
+    "create_deal_2": "0x3f5ef4c9c2206a8a0d04ae7095b233f320364ea367f6eb4c5b8d72f39e233137",
+    "verify_gate_2": "0xd8d5e635f70e6b54131519f409d6c2318087a3610cd3462707c2fb486aab5ee6",
+    "refund_2": "0xd3c9d0199e46c933977940009bd9a4bae69793494f77c4d00ee68b253a768b69"
+  },
+  "deals": {
+    "cg-1": {
+      "amount": "100000000000000000",
+      "buyer": "0x08b558924c307f1941b8fa39cfdfeaf91531e43b",
+      "could_not_determine": "Missing or unresolvable determination code; no completed verification result to assess the claim.",
+      "delivery_url": "",
+      "domain": "orbital",
+      "gate_outcome": "UNDETERMINED",
+      "gate_reason": "No determination code was supplied, so no completed verification covering the orbital node claim is available.",
+      "id": "cg-1",
+      "reliance": "The orbital node was in the orbit its telemetry claims during the paid pass",
+      "seller": "0x1130e2e6d79b1ff7e4b7ae4e36b53483ab1dfa2c",
+      "seller_bps": 0,
+      "service": "Orbital telemetry attestation for one satellite pass",
+      "status": "REFUNDED",
+      "verdict": "",
+      "vro_code": ""
+    },
+    "cg-2": {
+      "amount": "50000000000000000",
+      "buyer": "0x08b558924c307f1941b8fa39cfdfeaf91531e43b",
+      "could_not_determine": "No Certisyn determination code or COMPLETED scorecard covers the code_quality reliance; the capability endpoint does not list code_quality, and no independent verification of bug-free or fund-safe code is available.",
+      "delivery_url": "",
+      "domain": "code_quality",
+      "gate_outcome": "UNDETERMINED",
+      "gate_reason": "Seller supplied no determination code; resolution is NO_CODE_SUPPLIED, not COMPLETED. Fetched capability report has no code_quality domain, so declared domain alone does not verify bug-free or safe-to-delegate code.",
+      "id": "cg-2",
+      "reliance": "The seller agent's code is bug-free and safe to delegate funds to",
+      "seller": "0x1130e2e6d79b1ff7e4b7ae4e36b53483ab1dfa2c",
+      "seller_bps": 0,
+      "service": "Code audit of the seller agent",
+      "status": "REFUNDED",
+      "verdict": "",
+      "vro_code": ""
+    }
+  },
+  "partner_check": {
+    "partner": "Certisyn",
+    "capability_url": "https://certisyn.com/api/v1/verification/capability",
+    "denominators": {
+      "domains": 4,
+      "declared_registers": 29,
+      "registers_in_engine_bank": 29,
+      "declared_fraction": 1,
+      "gated_as_caller_supplied": 27
+    },
+    "declared_domains": [
+      {
+        "id": "kinetic",
+        "title": "Vehicle telemetry",
+        "maturity": "established"
+      },
+      {
+        "id": "orbital",
+        "title": "Orbital node claims",
+        "maturity": "established"
+      },
+      {
+        "id": "media_artefact",
+        "title": "Media artefact structure",
+        "maturity": "established"
+      },
+      {
+        "id": "media_supplied",
+        "title": "Supplied media planes and entity claims",
+        "maturity": "developmental"
+      }
+    ],
+    "claimed_domain": "orbital",
+    "domain_declared": true,
+    "domain_maturity": "established",
+    "registry_query": "Acme Corporation",
+    "registry_total": 1,
+    "registry_hits": [
+      {
+        "target": "Acme Corporation",
+        "verdict": "pass",
+        "last_analysis_at": "2026-07-20T05:02:47.954732+00:00"
+      }
+    ],
+    "checked_at": "2026-12-13T18:11:46.957Z"
+  },
+  "contract": "0x9a4C4352d3cc24b6E078Bc4e038224aCca8406fE",
+  "buyer": "0x08B558924C307F1941b8Fa39CfdFeaf91531e43B",
+  "seller": "0x1130E2E6d79B1fF7E4b7ae4e36b53483Ab1dfA2C"
+}

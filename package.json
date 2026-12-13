@@ -1,0 +1,1 @@
+{"dependencies":{"genlayer-js":"^2.2.0"},"description":"Verify-before-you-pay agent escrow: Certisyn partner API gated by GenLayer validators (Internet Court Partner Demo Lab)","name":"court-gate","private":true,"scripts":{"demo":"node deploy/deploy_and_exercise.mjs","partner-check":"node app/partner_check.mjs"},"type":"module","version":"0.1.0"}
