@@ -7,3 +7,4 @@ artifacts/
 .env
 deploy/run.log
 video/frames/
+node_modules
